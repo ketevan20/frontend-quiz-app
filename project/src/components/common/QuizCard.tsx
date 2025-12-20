@@ -27,7 +27,7 @@ const QuizCard = ({color, image, symbol, text, isSelected, onClick, isWrong, cor
             ${isCorrect ? 'ring-[3px] ring-[rgba(38,215,130,1)]!' : 'bg-white'} 
             ${isWrong ? 'ring-[3px] ring-[rgba(238,84,84,1)]' : 'bg-white'} `}>
 
-                <div className="w-14 h-14 rounded-2xl flex items-center justify-center max-sm:w-10 max-sm:h-10" style={{backgroundColor: background}}>
+                <div className="w-14 h-14 rounded-2xl flex items-center justify-center max-sm:w-10 max-sm:h-10 max-sm:rounded-md" style={{backgroundColor: background}}>
                     {image ? <img src={image} /> : <p className={`text-[rgba(98,108,127,1)] font-medium text-[28px] leading-[100%] tracking-[0%] max-sm:text-[18px] ${isSelected ? 'text-white' : 'text-[rgba(98,108,127,1)]'}`}>{symbol}</p>}
                 </div>
                 <p className="flex-1 text-[rgba(49,62,81,1)] font-medium text-[28px] leading-[100%] tracking-[0%] max-sm:text-[18px] dark:text-white">{text}</p>

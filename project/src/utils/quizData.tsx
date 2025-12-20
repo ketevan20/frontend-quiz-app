@@ -36,90 +36,90 @@ const quizData = {
       correctAnswer: 0,
       explanation: "Use 'font-weight: bold;' to make text bold."
     },
-    // {
-    //   id: 4,
-    //   question: "Which CSS property controls the space between elements?",
-    //   options: [
-    //     "spacing",
-    //     "margin",
-    //     "padding",
-    //     "border"
-    //   ],
-    //   correctAnswer: 1,
-    //   explanation: "Margin controls space between elements."
-    // },
-    // {
-    //   id: 5,
-    //   question: "What does the 'box-sizing: border-box;' property do?",
-    //   options: [
-    //     "Includes padding and border in element's total width/height",
-    //     "Adds a box shadow",
-    //     "Creates a border box",
-    //     "Sets box dimensions"
-    //   ],
-    //   correctAnswer: 0,
-    //   explanation: "It includes padding and border in element's total width/height."
-    // },
-    // {
-    //   id: 6,
-    //   question: "How do you center a div horizontally?",
-    //   options: [
-    //     "margin: auto;",
-    //     "align: center;",
-    //     "text-align: center;",
-    //     "center: true;"
-    //   ],
-    //   correctAnswer: 0,
-    //   explanation: "Use 'margin: auto;' to center a div horizontally."
-    // },
-    // {
-    //   id: 7,
-    //   question: "Which selector has the highest specificity?",
-    //   options: [
-    //     "Class selector",
-    //     "ID selector",
-    //     "Element selector",
-    //     "Universal selector"
-    //   ],
-    //   correctAnswer: 1,
-    //   explanation: "ID selector has the highest specificity."
-    // },
-    // {
-    //   id: 8,
-    //   question: "What is the default value of the position property?",
-    //   options: [
-    //     "relative",
-    //     "absolute",
-    //     "fixed",
-    //     "static"
-    //   ],
-    //   correctAnswer: 3,
-    //   explanation: "The default value of position is 'static'."
-    // },
-    // {
-    //   id: 9,
-    //   question: "How do you make a list display horizontally?",
-    //   options: [
-    //     "display: inline;",
-    //     "display: horizontal;",
-    //     "list-style: horizontal;",
-    //     "flex-direction: row;"
-    //   ],
-    //   correctAnswer: 0,
-    //   explanation: "Use 'display: inline;' or 'display: inline-block;' for horizontal lists."
-    // },
-    // {
-    //   id: 10,
-    //   question: "Which property is used to create rounded corners?",
-    //   options: [
-    //     "border-radius",
-    //     "corner-radius",
-    //     "rounded-corners",
-    //     "border-round"
-    //   ],
-    //   correctAnswer: 0,
-    //   explanation: "Use 'border-radius' to create rounded corners."
-    // }
+    {
+      id: 4,
+      question: "Which CSS property controls the space between elements?",
+      options: [
+        "spacing",
+        "margin",
+        "padding",
+        "border"
+      ],
+      correctAnswer: 1,
+      explanation: "Margin controls space between elements."
+    },
+    {
+      id: 5,
+      question: "What does the 'box-sizing: border-box;' property do?",
+      options: [
+        "Includes padding and border in element's total width/height",
+        "Adds a box shadow",
+        "Creates a border box",
+        "Sets box dimensions"
+      ],
+      correctAnswer: 0,
+      explanation: "It includes padding and border in element's total width/height."
+    },
+    {
+      id: 6,
+      question: "How do you center a div horizontally?",
+      options: [
+        "margin: auto;",
+        "align: center;",
+        "text-align: center;",
+        "center: true;"
+      ],
+      correctAnswer: 0,
+      explanation: "Use 'margin: auto;' to center a div horizontally."
+    },
+    {
+      id: 7,
+      question: "Which selector has the highest specificity?",
+      options: [
+        "Class selector",
+        "ID selector",
+        "Element selector",
+        "Universal selector"
+      ],
+      correctAnswer: 1,
+      explanation: "ID selector has the highest specificity."
+    },
+    {
+      id: 8,
+      question: "What is the default value of the position property?",
+      options: [
+        "relative",
+        "absolute",
+        "fixed",
+        "static"
+      ],
+      correctAnswer: 3,
+      explanation: "The default value of position is 'static'."
+    },
+    {
+      id: 9,
+      question: "How do you make a list display horizontally?",
+      options: [
+        "display: inline;",
+        "display: horizontal;",
+        "list-style: horizontal;",
+        "flex-direction: row;"
+      ],
+      correctAnswer: 0,
+      explanation: "Use 'display: inline;' or 'display: inline-block;' for horizontal lists."
+    },
+    {
+      id: 10,
+      question: "Which property is used to create rounded corners?",
+      options: [
+        "border-radius",
+        "corner-radius",
+        "rounded-corners",
+        "border-round"
+      ],
+      correctAnswer: 0,
+      explanation: "Use 'border-radius' to create rounded corners."
+    }
   ],
   
   html: [
